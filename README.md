@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#172](https://github.com/launchdarkly/ld-relay-helm/pull/172) in [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm)
-2. 💪 Opened PR [#1007](https://github.com/launchdarkly/ld-relay/pull/1007) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
-3. 💪 Opened PR [#1006](https://github.com/launchdarkly/ld-relay/pull/1006) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
-4. 🎉 Merged PR [#84](https://github.com/launchdarkly/eventsource/pull/84) in [launchdarkly/eventsource](https://github.com/launchdarkly/eventsource)
-5. 🗣 Commented on [#308](https://github.com/launchdarkly/php-server-sdk/pull/308#issuecomment-7288741912) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
+1. 🗣 Commented on [#306](https://github.com/launchdarkly/php-server-sdk/pull/306#issuecomment-7293091442) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
+2. 🗣 Commented on [#308](https://github.com/launchdarkly/php-server-sdk/pull/308#issuecomment-7293086888) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
+3. 💪 Opened PR [#172](https://github.com/launchdarkly/ld-relay-helm/pull/172) in [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm)
+4. 💪 Opened PR [#1007](https://github.com/launchdarkly/ld-relay/pull/1007) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
+5. 💪 Opened PR [#1006](https://github.com/launchdarkly/ld-relay/pull/1006) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
 <!--END_SECTION:activity-->
 
 ### Github Stats
