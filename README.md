@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#306](https://github.com/launchdarkly/php-server-sdk/pull/306#issuecomment-7293091442) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
-2. 🗣 Commented on [#308](https://github.com/launchdarkly/php-server-sdk/pull/308#issuecomment-7293086888) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
-3. 💪 Opened PR [#172](https://github.com/launchdarkly/ld-relay-helm/pull/172) in [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm)
-4. 💪 Opened PR [#1007](https://github.com/launchdarkly/ld-relay/pull/1007) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
-5. 💪 Opened PR [#1006](https://github.com/launchdarkly/ld-relay/pull/1006) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
+1. 💪 Opened PR [#519](https://github.com/launchdarkly/ruby-server-sdk/pull/519) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+2. 💪 Opened PR [#518](https://github.com/launchdarkly/ruby-server-sdk/pull/518) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+3. 💪 Opened PR [#708](https://github.com/launchdarkly/sdk-test-harness/pull/708) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
+4. 💪 Opened PR [#707](https://github.com/launchdarkly/sdk-test-harness/pull/707) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
+5. 🎉 Merged PR [#295](https://github.com/launchdarkly/java-core/pull/295) in [launchdarkly/java-core](https://github.com/launchdarkly/java-core)
 <!--END_SECTION:activity-->
 
 ### Github Stats
