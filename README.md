@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#519](https://github.com/launchdarkly/ruby-server-sdk/pull/519) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-2. 💪 Opened PR [#518](https://github.com/launchdarkly/ruby-server-sdk/pull/518) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-3. 💪 Opened PR [#708](https://github.com/launchdarkly/sdk-test-harness/pull/708) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-4. 💪 Opened PR [#707](https://github.com/launchdarkly/sdk-test-harness/pull/707) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-5. 🎉 Merged PR [#295](https://github.com/launchdarkly/java-core/pull/295) in [launchdarkly/java-core](https://github.com/launchdarkly/java-core)
+1. 🎉 Merged PR [#431](https://github.com/launchdarkly/dotnet-core/pull/431) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
+2. 🎉 Merged PR [#434](https://github.com/launchdarkly/dotnet-core/pull/434) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
+3. 🗣 Commented on [#148](https://github.com/launchdarkly/haskell-server-sdk/pull/148#issuecomment-7353342423) in [launchdarkly/haskell-server-sdk](https://github.com/launchdarkly/haskell-server-sdk)
+4. 🎉 Merged PR [#433](https://github.com/launchdarkly/dotnet-core/pull/433) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
+5. 🎉 Merged PR [#432](https://github.com/launchdarkly/dotnet-core/pull/432) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
 <!--END_SECTION:activity-->
 
 ### Github Stats
