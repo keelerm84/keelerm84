@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#85](https://github.com/launchdarkly/eventsource/pull/85) in [launchdarkly/eventsource](https://github.com/launchdarkly/eventsource)
-2. 💪 Opened PR [#526](https://github.com/launchdarkly/go-server-sdk/pull/526) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
-3. 💪 Opened PR [#529](https://github.com/launchdarkly/ruby-server-sdk/pull/529) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-4. 🎉 Merged PR [#581](https://github.com/launchdarkly/python-server-sdk/pull/581) in [launchdarkly/python-server-sdk](https://github.com/launchdarkly/python-server-sdk)
-5. 💪 Opened PR [#528](https://github.com/launchdarkly/ruby-server-sdk/pull/528) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+1. 🎉 Merged PR [#529](https://github.com/launchdarkly/go-server-sdk/pull/529) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
+2. 💪 Opened PR [#530](https://github.com/launchdarkly/go-server-sdk/pull/530) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
+3. 💪 Opened PR [#529](https://github.com/launchdarkly/go-server-sdk/pull/529) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
+4. 💪 Opened PR [#532](https://github.com/launchdarkly/ruby-server-sdk/pull/532) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+5. 💪 Opened PR [#531](https://github.com/launchdarkly/ruby-server-sdk/pull/531) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
 <!--END_SECTION:activity-->
 
 ### Github Stats
