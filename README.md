@@ -44,9 +44,9 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#150](https://github.com/launchdarkly/haskell-server-sdk/pull/150) in [launchdarkly/haskell-server-sdk](https://github.com/launchdarkly/haskell-server-sdk)
-2. 🎉 Merged PR [#533](https://github.com/launchdarkly/ruby-server-sdk/pull/533) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-3. 💪 Opened PR [#174](https://github.com/launchdarkly/ld-relay-helm/pull/174) in [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm)
+1. 💪 Opened PR [#175](https://github.com/launchdarkly/ld-relay-helm/pull/175) in [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm)
+2. 💪 Opened PR [#535](https://github.com/launchdarkly/ruby-server-sdk/pull/535) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+3. 🎉 Merged PR [#174](https://github.com/launchdarkly/ld-relay-helm/pull/174) in [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm)
 4. 🗣 Commented on [#171](https://github.com/launchdarkly/ld-relay-helm/pull/171#issuecomment-7424989539) in [launchdarkly/ld-relay-helm](https://github.com/launchdarkly/ld-relay-helm)
 5. 🎉 Merged PR [#141](https://github.com/launchdarkly/gh-actions/pull/141) in [launchdarkly/gh-actions](https://github.com/launchdarkly/gh-actions)
 <!--END_SECTION:activity-->
