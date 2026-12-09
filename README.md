@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1021](https://github.com/launchdarkly/ld-relay/pull/1021) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
-2. 🎉 Merged PR [#1019](https://github.com/launchdarkly/ld-relay/pull/1019) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
-3. 💪 Opened PR [#1021](https://github.com/launchdarkly/ld-relay/pull/1021) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
-4. 🎉 Merged PR [#317](https://github.com/launchdarkly/php-server-sdk/pull/317) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
-5. 💪 Opened PR [#317](https://github.com/launchdarkly/php-server-sdk/pull/317) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
+1. 💪 Opened PR [#2283](https://github.com/launchdarkly/js-core/pull/2283) in [launchdarkly/js-core](https://github.com/launchdarkly/js-core)
+2. 💪 Opened PR [#229](https://github.com/launchdarkly/rust-server-sdk/pull/229) in [launchdarkly/rust-server-sdk](https://github.com/launchdarkly/rust-server-sdk)
+3. 🎉 Merged PR [#2281](https://github.com/launchdarkly/js-core/pull/2281) in [launchdarkly/js-core](https://github.com/launchdarkly/js-core)
+4. 💪 Opened PR [#538](https://github.com/launchdarkly/ruby-server-sdk/pull/538) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+5. 💪 Opened PR [#607](https://github.com/launchdarkly/python-server-sdk/pull/607) in [launchdarkly/python-server-sdk](https://github.com/launchdarkly/python-server-sdk)
 <!--END_SECTION:activity-->
 
 ### Github Stats
