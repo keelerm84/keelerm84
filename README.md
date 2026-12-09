@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2283](https://github.com/launchdarkly/js-core/pull/2283) in [launchdarkly/js-core](https://github.com/launchdarkly/js-core)
-2. 💪 Opened PR [#229](https://github.com/launchdarkly/rust-server-sdk/pull/229) in [launchdarkly/rust-server-sdk](https://github.com/launchdarkly/rust-server-sdk)
-3. 🎉 Merged PR [#2281](https://github.com/launchdarkly/js-core/pull/2281) in [launchdarkly/js-core](https://github.com/launchdarkly/js-core)
-4. 💪 Opened PR [#538](https://github.com/launchdarkly/ruby-server-sdk/pull/538) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-5. 💪 Opened PR [#607](https://github.com/launchdarkly/python-server-sdk/pull/607) in [launchdarkly/python-server-sdk](https://github.com/launchdarkly/python-server-sdk)
+1. 🎉 Merged PR [#36](https://github.com/launchdarkly/go-semver/pull/36) in [launchdarkly/go-semver](https://github.com/launchdarkly/go-semver)
+2. 💪 Opened PR [#157](https://github.com/launchdarkly/rust-eventsource-client/pull/157) in [launchdarkly/rust-eventsource-client](https://github.com/launchdarkly/rust-eventsource-client)
+3. 💪 Opened PR [#45](https://github.com/launchdarkly/sse-contract-tests/pull/45) in [launchdarkly/sse-contract-tests](https://github.com/launchdarkly/sse-contract-tests)
+4. 💪 Opened PR [#105](https://github.com/launchdarkly/ruby-eventsource/pull/105) in [launchdarkly/ruby-eventsource](https://github.com/launchdarkly/ruby-eventsource)
+5. 💪 Opened PR [#128](https://github.com/launchdarkly/swift-eventsource/pull/128) in [launchdarkly/swift-eventsource](https://github.com/launchdarkly/swift-eventsource)
 <!--END_SECTION:activity-->
 
 ### Github Stats
