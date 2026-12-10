@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#318](https://github.com/launchdarkly/php-server-sdk/pull/318#issuecomment-7565256056) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
-2. 🗣 Commented on [#318](https://github.com/launchdarkly/php-server-sdk/pull/318#issuecomment-7564701867) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
-3. 🎉 Merged PR [#20](https://github.com/launchdarkly/go-ntlmssp/pull/20) in [launchdarkly/go-ntlmssp](https://github.com/launchdarkly/go-ntlmssp)
-4. 💪 Opened PR [#20](https://github.com/launchdarkly/go-ntlmssp/pull/20) in [launchdarkly/go-ntlmssp](https://github.com/launchdarkly/go-ntlmssp)
-5. 🎉 Merged PR [#538](https://github.com/launchdarkly/ruby-server-sdk/pull/538) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+1. 🎉 Merged PR [#672](https://github.com/launchdarkly/cpp-sdks/pull/672) in [launchdarkly/cpp-sdks](https://github.com/launchdarkly/cpp-sdks)
+2. 🎉 Merged PR [#320](https://github.com/launchdarkly/php-server-sdk/pull/320) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
+3. 🎉 Merged PR [#151](https://github.com/launchdarkly/haskell-server-sdk/pull/151) in [launchdarkly/haskell-server-sdk](https://github.com/launchdarkly/haskell-server-sdk)
+4. 🎉 Merged PR [#442](https://github.com/launchdarkly/dotnet-core/pull/442) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
+5. 🎉 Merged PR [#141](https://github.com/launchdarkly/lua-server-sdk/pull/141) in [launchdarkly/lua-server-sdk](https://github.com/launchdarkly/lua-server-sdk)
 <!--END_SECTION:activity-->
 
 ### Github Stats
