@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#36](https://github.com/launchdarkly/go-semver/pull/36) in [launchdarkly/go-semver](https://github.com/launchdarkly/go-semver)
-2. 💪 Opened PR [#157](https://github.com/launchdarkly/rust-eventsource-client/pull/157) in [launchdarkly/rust-eventsource-client](https://github.com/launchdarkly/rust-eventsource-client)
-3. 💪 Opened PR [#45](https://github.com/launchdarkly/sse-contract-tests/pull/45) in [launchdarkly/sse-contract-tests](https://github.com/launchdarkly/sse-contract-tests)
-4. 💪 Opened PR [#105](https://github.com/launchdarkly/ruby-eventsource/pull/105) in [launchdarkly/ruby-eventsource](https://github.com/launchdarkly/ruby-eventsource)
-5. 💪 Opened PR [#128](https://github.com/launchdarkly/swift-eventsource/pull/128) in [launchdarkly/swift-eventsource](https://github.com/launchdarkly/swift-eventsource)
+1. 🗣 Commented on [#318](https://github.com/launchdarkly/php-server-sdk/pull/318#issuecomment-7565256056) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
+2. 🗣 Commented on [#318](https://github.com/launchdarkly/php-server-sdk/pull/318#issuecomment-7564701867) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
+3. 🎉 Merged PR [#20](https://github.com/launchdarkly/go-ntlmssp/pull/20) in [launchdarkly/go-ntlmssp](https://github.com/launchdarkly/go-ntlmssp)
+4. 💪 Opened PR [#20](https://github.com/launchdarkly/go-ntlmssp/pull/20) in [launchdarkly/go-ntlmssp](https://github.com/launchdarkly/go-ntlmssp)
+5. 🎉 Merged PR [#538](https://github.com/launchdarkly/ruby-server-sdk/pull/538) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
 <!--END_SECTION:activity-->
 
 ### Github Stats
