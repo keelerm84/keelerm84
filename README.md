@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#728](https://github.com/launchdarkly/sdk-test-harness/pull/728) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-2. 💪 Opened PR [#727](https://github.com/launchdarkly/sdk-test-harness/pull/727) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-3. 💪 Opened PR [#152](https://github.com/launchdarkly/haskell-server-sdk/pull/152) in [launchdarkly/haskell-server-sdk](https://github.com/launchdarkly/haskell-server-sdk)
-4. 💪 Opened PR [#540](https://github.com/launchdarkly/ruby-server-sdk/pull/540) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-5. 💪 Opened PR [#316](https://github.com/launchdarkly/java-core/pull/316) in [launchdarkly/java-core](https://github.com/launchdarkly/java-core)
+1. 🎉 Merged PR [#96](https://github.com/launchdarkly/go-server-sdk-evaluation/pull/96) in [launchdarkly/go-server-sdk-evaluation](https://github.com/launchdarkly/go-server-sdk-evaluation)
+2. 🎉 Merged PR [#95](https://github.com/launchdarkly/go-server-sdk-evaluation/pull/95) in [launchdarkly/go-server-sdk-evaluation](https://github.com/launchdarkly/go-server-sdk-evaluation)
+3. 🎉 Merged PR [#728](https://github.com/launchdarkly/sdk-test-harness/pull/728) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
+4. 🎉 Merged PR [#727](https://github.com/launchdarkly/sdk-test-harness/pull/727) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
+5. 🎉 Merged PR [#321](https://github.com/launchdarkly/php-server-sdk/pull/321) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
 <!--END_SECTION:activity-->
 
 ### Github Stats
