@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#96](https://github.com/launchdarkly/go-server-sdk-evaluation/pull/96) in [launchdarkly/go-server-sdk-evaluation](https://github.com/launchdarkly/go-server-sdk-evaluation)
-2. 🎉 Merged PR [#95](https://github.com/launchdarkly/go-server-sdk-evaluation/pull/95) in [launchdarkly/go-server-sdk-evaluation](https://github.com/launchdarkly/go-server-sdk-evaluation)
-3. 🎉 Merged PR [#728](https://github.com/launchdarkly/sdk-test-harness/pull/728) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-4. 🎉 Merged PR [#727](https://github.com/launchdarkly/sdk-test-harness/pull/727) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-5. 🎉 Merged PR [#321](https://github.com/launchdarkly/php-server-sdk/pull/321) in [launchdarkly/php-server-sdk](https://github.com/launchdarkly/php-server-sdk)
+1. 🗣 Commented on [#544](https://github.com/launchdarkly/ruby-server-sdk/pull/544#issuecomment-7739577875) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+2. 🗣 Commented on [#543](https://github.com/launchdarkly/ruby-server-sdk/issues/543#issuecomment-7740032768) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+3. ❌ Closed PR [#544](https://github.com/launchdarkly/ruby-server-sdk/pull/544) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+4. 🗣 Commented on [#441](https://github.com/launchdarkly/dotnet-core/pull/441#issuecomment-7738290601) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
+5. ❌ Closed PR [#441](https://github.com/launchdarkly/dotnet-core/pull/441) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
 <!--END_SECTION:activity-->
 
 ### Github Stats
