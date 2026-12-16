@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#544](https://github.com/launchdarkly/ruby-server-sdk/pull/544#issuecomment-7739577875) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-2. 🗣 Commented on [#543](https://github.com/launchdarkly/ruby-server-sdk/issues/543#issuecomment-7740032768) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-3. ❌ Closed PR [#544](https://github.com/launchdarkly/ruby-server-sdk/pull/544) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-4. 🗣 Commented on [#441](https://github.com/launchdarkly/dotnet-core/pull/441#issuecomment-7738290601) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
-5. ❌ Closed PR [#441](https://github.com/launchdarkly/dotnet-core/pull/441) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
+1. 💪 Opened PR [#1037](https://github.com/launchdarkly/ld-relay/pull/1037) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
+2. 🗣 Commented on [#544](https://github.com/launchdarkly/ruby-server-sdk/pull/544#issuecomment-7739577875) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+3. 🗣 Commented on [#543](https://github.com/launchdarkly/ruby-server-sdk/issues/543#issuecomment-7740032768) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+4. ❌ Closed PR [#544](https://github.com/launchdarkly/ruby-server-sdk/pull/544) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+5. 🗣 Commented on [#441](https://github.com/launchdarkly/dotnet-core/pull/441#issuecomment-7738290601) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
 <!--END_SECTION:activity-->
 
 ### Github Stats
