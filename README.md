@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#741](https://github.com/launchdarkly/sdk-test-harness/pull/741) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-2. 🎉 Merged PR [#544](https://github.com/launchdarkly/go-server-sdk/pull/544) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
-3. 💪 Opened PR [#619](https://github.com/launchdarkly/python-server-sdk/pull/619) in [launchdarkly/python-server-sdk](https://github.com/launchdarkly/python-server-sdk)
-4. 💪 Opened PR [#549](https://github.com/launchdarkly/ruby-server-sdk/pull/549) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-5. 🎉 Merged PR [#981](https://github.com/launchdarkly/ld-relay/pull/981) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
+1. 🎉 Merged PR [#549](https://github.com/launchdarkly/ruby-server-sdk/pull/549) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+2. 💪 Opened PR [#76](https://github.com/launchdarkly/roku-client-sdk/pull/76) in [launchdarkly/roku-client-sdk](https://github.com/launchdarkly/roku-client-sdk)
+3. 🎉 Merged PR [#1038](https://github.com/launchdarkly/ld-relay/pull/1038) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
+4. 💪 Opened PR [#2304](https://github.com/launchdarkly/js-core/pull/2304) in [launchdarkly/js-core](https://github.com/launchdarkly/js-core)
+5. 💪 Opened PR [#1038](https://github.com/launchdarkly/ld-relay/pull/1038) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
 <!--END_SECTION:activity-->
 
 ### Github Stats
