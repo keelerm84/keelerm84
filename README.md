@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#739](https://github.com/launchdarkly/sdk-test-harness/pull/739) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-2. 🎉 Merged PR [#740](https://github.com/launchdarkly/sdk-test-harness/pull/740) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
-3. 🎉 Merged PR [#449](https://github.com/launchdarkly/dotnet-core/pull/449) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
-4. 🎉 Merged PR [#320](https://github.com/launchdarkly/java-core/pull/320) in [launchdarkly/java-core](https://github.com/launchdarkly/java-core)
-5. 🎉 Merged PR [#676](https://github.com/launchdarkly/cpp-sdks/pull/676) in [launchdarkly/cpp-sdks](https://github.com/launchdarkly/cpp-sdks)
+1. 💪 Opened PR [#556](https://github.com/launchdarkly/ruby-server-sdk/pull/556) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+2. 🎉 Merged PR [#536](https://github.com/launchdarkly/ruby-server-sdk/pull/536) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+3. 🎉 Merged PR [#554](https://github.com/launchdarkly/ruby-server-sdk/pull/554) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+4. 🎉 Merged PR [#620](https://github.com/launchdarkly/python-server-sdk/pull/620) in [launchdarkly/python-server-sdk](https://github.com/launchdarkly/python-server-sdk)
+5. 💪 Opened PR [#2309](https://github.com/launchdarkly/js-core/pull/2309) in [launchdarkly/js-core](https://github.com/launchdarkly/js-core)
 <!--END_SECTION:activity-->
 
 ### Github Stats
