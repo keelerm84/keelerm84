@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#549](https://github.com/launchdarkly/ruby-server-sdk/pull/549) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-2. 💪 Opened PR [#76](https://github.com/launchdarkly/roku-client-sdk/pull/76) in [launchdarkly/roku-client-sdk](https://github.com/launchdarkly/roku-client-sdk)
-3. 🎉 Merged PR [#1038](https://github.com/launchdarkly/ld-relay/pull/1038) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
-4. 💪 Opened PR [#2304](https://github.com/launchdarkly/js-core/pull/2304) in [launchdarkly/js-core](https://github.com/launchdarkly/js-core)
-5. 💪 Opened PR [#1038](https://github.com/launchdarkly/ld-relay/pull/1038) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
+1. 🎉 Merged PR [#739](https://github.com/launchdarkly/sdk-test-harness/pull/739) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
+2. 🎉 Merged PR [#740](https://github.com/launchdarkly/sdk-test-harness/pull/740) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
+3. 🎉 Merged PR [#449](https://github.com/launchdarkly/dotnet-core/pull/449) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
+4. 🎉 Merged PR [#320](https://github.com/launchdarkly/java-core/pull/320) in [launchdarkly/java-core](https://github.com/launchdarkly/java-core)
+5. 🎉 Merged PR [#676](https://github.com/launchdarkly/cpp-sdks/pull/676) in [launchdarkly/cpp-sdks](https://github.com/launchdarkly/cpp-sdks)
 <!--END_SECTION:activity-->
 
 ### Github Stats
