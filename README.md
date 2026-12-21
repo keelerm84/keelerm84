@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#556](https://github.com/launchdarkly/ruby-server-sdk/pull/556) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-2. 🎉 Merged PR [#536](https://github.com/launchdarkly/ruby-server-sdk/pull/536) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-3. 🎉 Merged PR [#554](https://github.com/launchdarkly/ruby-server-sdk/pull/554) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-4. 🎉 Merged PR [#620](https://github.com/launchdarkly/python-server-sdk/pull/620) in [launchdarkly/python-server-sdk](https://github.com/launchdarkly/python-server-sdk)
-5. 💪 Opened PR [#2309](https://github.com/launchdarkly/js-core/pull/2309) in [launchdarkly/js-core](https://github.com/launchdarkly/js-core)
+1. 🎉 Merged PR [#558](https://github.com/launchdarkly/ruby-server-sdk/pull/558) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+2. 🎉 Merged PR [#546](https://github.com/launchdarkly/go-server-sdk/pull/546) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
+3. 🎉 Merged PR [#452](https://github.com/launchdarkly/dotnet-core/pull/452) in [launchdarkly/dotnet-core](https://github.com/launchdarkly/dotnet-core)
+4. 🎉 Merged PR [#744](https://github.com/launchdarkly/sdk-test-harness/pull/744) in [launchdarkly/sdk-test-harness](https://github.com/launchdarkly/sdk-test-harness)
+5. 🎉 Merged PR [#321](https://github.com/launchdarkly/java-core/pull/321) in [launchdarkly/java-core](https://github.com/launchdarkly/java-core)
 <!--END_SECTION:activity-->
 
 ### Github Stats
