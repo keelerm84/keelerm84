@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#548](https://github.com/launchdarkly/go-server-sdk/issues/548#issuecomment-8032209511) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
-2. 💪 Opened PR [#583](https://github.com/launchdarkly/ruby-server-sdk/pull/583) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-3. 🎉 Merged PR [#582](https://github.com/launchdarkly/ruby-server-sdk/pull/582) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-4. 💪 Opened PR [#582](https://github.com/launchdarkly/ruby-server-sdk/pull/582) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-5. 💪 Opened PR [#581](https://github.com/launchdarkly/ruby-server-sdk/pull/581) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+1. 🗣 Commented on [#591](https://github.com/launchdarkly/ios-client-sdk/issues/591#issuecomment-8044165895) in [launchdarkly/ios-client-sdk](https://github.com/launchdarkly/ios-client-sdk)
+2. 🗣 Commented on [#564](https://github.com/launchdarkly/ruby-server-sdk/pull/564#issuecomment-8044165631) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
+3. 🗣 Commented on [#1042](https://github.com/launchdarkly/ld-relay/pull/1042#issuecomment-8044165339) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
+4. 🗣 Commented on [#547](https://github.com/launchdarkly/go-server-sdk/pull/547#issuecomment-8044164998) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
+5. 🗣 Commented on [#263](https://github.com/launchdarkly/erlang-server-sdk/pull/263#issuecomment-8044164701) in [launchdarkly/erlang-server-sdk](https://github.com/launchdarkly/erlang-server-sdk)
 <!--END_SECTION:activity-->
 
 ### Github Stats
