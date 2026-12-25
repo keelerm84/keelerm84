@@ -44,11 +44,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#591](https://github.com/launchdarkly/ios-client-sdk/issues/591#issuecomment-8044165895) in [launchdarkly/ios-client-sdk](https://github.com/launchdarkly/ios-client-sdk)
-2. 🗣 Commented on [#564](https://github.com/launchdarkly/ruby-server-sdk/pull/564#issuecomment-8044165631) in [launchdarkly/ruby-server-sdk](https://github.com/launchdarkly/ruby-server-sdk)
-3. 🗣 Commented on [#1042](https://github.com/launchdarkly/ld-relay/pull/1042#issuecomment-8044165339) in [launchdarkly/ld-relay](https://github.com/launchdarkly/ld-relay)
-4. 🗣 Commented on [#547](https://github.com/launchdarkly/go-server-sdk/pull/547#issuecomment-8044164998) in [launchdarkly/go-server-sdk](https://github.com/launchdarkly/go-server-sdk)
-5. 🗣 Commented on [#263](https://github.com/launchdarkly/erlang-server-sdk/pull/263#issuecomment-8044164701) in [launchdarkly/erlang-server-sdk](https://github.com/launchdarkly/erlang-server-sdk)
+1. 🎉 Merged PR [#85](https://github.com/kinyoklion/carcimaid/pull/85) in [kinyoklion/carcimaid](https://github.com/kinyoklion/carcimaid)
+2. 🗣 Commented on [#85](https://github.com/kinyoklion/carcimaid/pull/85#issuecomment-8050346854) in [kinyoklion/carcimaid](https://github.com/kinyoklion/carcimaid)
+3. 💪 Opened PR [#85](https://github.com/kinyoklion/carcimaid/pull/85) in [kinyoklion/carcimaid](https://github.com/kinyoklion/carcimaid)
+4. ❌ Closed PR [#84](https://github.com/kinyoklion/carcimaid/pull/84) in [kinyoklion/carcimaid](https://github.com/kinyoklion/carcimaid)
+5. 🗣 Commented on [#84](https://github.com/kinyoklion/carcimaid/pull/84#issuecomment-8049570900) in [kinyoklion/carcimaid](https://github.com/kinyoklion/carcimaid)
 <!--END_SECTION:activity-->
 
 ### Github Stats
