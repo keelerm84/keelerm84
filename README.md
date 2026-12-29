@@ -34,11 +34,11 @@ I enjoy modernizing legacy systems, by breathing new life into an aging code bas
 ### Blogs posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Is it still worth the time?](https://cupfullofcode.com/blog/2026/12/29/is-it-still-worth-the-time/)
+- [Ask tmux for your own pane](https://cupfullofcode.com/sips/ask-tmux-for-your-own-pane/)
 - [Fresh coffee](https://cupfullofcode.com/sips/fresh-coffee/)
 - [Kill the server, not the browser](https://cupfullofcode.com/sips/kill-the-server-not-the-browser/)
 - [The line a bare clone leaves out](https://cupfullofcode.com/sips/the-line-a-bare-clone-leaves-out/)
-- [Deploying Hugo With Github Actions](https://cupfullofcode.com/blog/2018/12/21/deploying-hugo-with-github-actions/)
-- [A Look at Vim and Emacs](https://cupfullofcode.com/blog/2015/03/29/a-look-at-vim-and-emacs/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Recent Activity
